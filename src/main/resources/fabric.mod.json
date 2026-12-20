@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "bayymod",
+  "version": "${version}",
+  "name": "BayyMod",
+  "description": "BayyMod is a premium utility mod for Minecraft 1.20.1 (Fabric). It adds AuraKill, an attack aura that works with any item, from swords and axes to bare fists, and still lands a hit on the nearest target when your swing is slightly off; Auto Aim for bows, which sways around the target for a moment before locking on, with distance drop and target movement taken into account; Auto Totem, which puts a Totem of Undying back into your offhand right after one is used; and Auto Gapple, which eats a golden apple for you when your health falls below a level you choose. For building and farming there is Auto Tool, which switches to the best pickaxe, axe, shovel or hoe for the block you are working on and switches back afterwards, and Auto Click, which holds mine or use for you for hands-free mining, chopping and tilling. Auto Brewing fills a nearby brewing stand for you and brews the potion you pick, such as poison, healing or regeneration, in normal, splash or lingering form, as long as you carry the ingredients. Everything can be adjusted from the in-game menu (press . by default): choose whether players, mobs or both are targeted and tune every delay, or flip each feature with its own keybind. This mod is premium only, made by developer BayyyNewBack. My TikTok is BayyyNewBack, don't forget to follow!",
+  "authors": [
+    "BayyyNewBack"
+  ],
+  "contact": {
+    "homepage": "https://www.tiktok.com/@BayyyNewBack",
+    "tiktok": "https://www.tiktok.com/@BayyyNewBack"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/bayymod/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.bayy.mod.BayyMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

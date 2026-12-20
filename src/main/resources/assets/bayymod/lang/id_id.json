@@ -1,0 +1,11 @@
+{
+  "key.bayymod.menu": "Open BayyMod Menu",
+  "key.bayymod.aura": "Toggle AuraKill",
+  "key.bayymod.aim": "Toggle Auto Aim",
+  "key.bayymod.totem": "Toggle Auto Totem",
+  "category.bayymod": "BayyMod",
+  "key.bayymod.gapple": "Toggle Auto Gapple",
+  "key.bayymod.tool": "Toggle Auto Tool",
+  "key.bayymod.mining": "Toggle Auto Mining",
+  "key.bayymod.brew": "Toggle Auto Brewing"
+}
